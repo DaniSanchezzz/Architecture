@@ -13,6 +13,9 @@ body{
             align-items: center;
             font-family: cinzel;
             width: 80%;
+            opacity: 0.5;
+            transform: translateX(-30px);
+            animation: fromLeft 0.9s ease-out forwards;
 
             .visor__title{
                 font-size: 2.5rem;
@@ -42,4 +45,15 @@ body{
             }
         }
     }
+}
+
+@keyframes fromLeft {
+  from {
+    opacity: 0.5;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
