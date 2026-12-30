@@ -1,0 +1,17 @@
+@font-face {
+    font-family: cinzel;
+    src: url(../src/fonts/Cinzel/Cinzel-VariableFont_wght.ttf);
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0 auto;
+
+    .main{
+        max-width: 1200px;
+        min-width: 400px;
+    }
+}

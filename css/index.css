@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(238, 233, 233);
+
+    .main{
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+
+        .visor{
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: cinzel;
+            width: 80%;
+
+            .visor__title{
+                font-size: 2.5rem;
+            }
+
+            .visor__img{
+                width: 100%;
+                margin-bottom: 0;
+            }
+
+            .visor__link{
+                margin-top: 0;
+                width: 98%;
+                background-color: black;
+                color: white;
+                text-decoration: none;
+                font-weight: bolder;
+                text-align: center;
+                padding: 10px;
+                border: 4px solid transparent;
+
+                &:hover{
+                    background-color: rgb(238, 233, 233);
+                    color: black;
+                    border: 4px solid black;
+                }
+            }
+        }
+    }
+}
