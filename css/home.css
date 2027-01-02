@@ -1,0 +1,45 @@
+.main{
+
+    font-family: cormorant;
+    color: #121112;
+
+    .intro{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: rgb(234, 231, 231);
+
+        .intro__title{
+            font-family: cinzel;
+            letter-spacing: 1px;
+        }
+
+        .intro__text{
+            font-family: cormorant;
+            font-weight: bold;
+            font-style: italic;
+            margin-top: 0;
+        }
+    }
+
+    .description{
+        display: flex;
+        justify-content: space-between;
+        border-top: 2px solid black ;
+        border-bottom: 2px solid black ;
+
+        .description__img{
+            width: 15%;
+        }
+
+        .description__text{
+            font-size: 1.2remrem;
+            font-weight: bolder;
+            display: flex;
+            align-items: center;
+            letter-spacing: 1px;
+        }
+    }
+}
