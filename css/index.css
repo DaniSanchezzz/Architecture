@@ -1,32 +1,35 @@
-body{
+body {
     background-color: rgb(238, 233, 233);
+    height: 100vh;
+    display: flex;
+    align-items: center;
 
-    .main{
+    .main {
         margin: 0 auto;
         display: flex;
         align-items: center;
 
-        .visor{
+        .visor {
             margin: 0 auto;
             display: flex;
             flex-direction: column;
             align-items: center;
             font-family: cinzel;
-            width: 80%;
+            max-width: 80%;
             opacity: 0.5;
-            transform: translateX(-30px);
+            transform: translate(-30px, -4vh);
             animation: fromLeft 0.9s ease-out forwards;
 
-            .visor__title{
+            .visor__title {
                 font-size: 2.5rem;
             }
 
-            .visor__img{
+            .visor__img {
                 width: 100%;
                 margin-bottom: 0;
             }
 
-            .visor__link{
+            .visor__link {
                 margin-top: 0;
                 width: 98%;
                 background-color: black;
@@ -37,7 +40,7 @@ body{
                 padding: 10px;
                 border: 4px solid transparent;
 
-                &:hover{
+                &:hover {
                     background-color: rgb(238, 233, 233);
                     color: black;
                     border: 4px solid black;
@@ -48,12 +51,46 @@ body{
 }
 
 @keyframes fromLeft {
-  from {
-    opacity: 0.5;
-    transform: translateX(-30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
+    from {
+        opacity: 0.5;
+        transform: translate(-30px, -4vh);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(0, -4vh);
+    }
 }
+
+@media (min-width: 600px) {
+
+    body {
+        .main {
+            .visor {
+                max-width: 60%;
+            }
+        }
+    }
+}
+
+
+@media (min-width: 800px) {
+    body {
+        .main {
+            .visor {
+                max-width: 40%;
+            }
+        }
+    }
+}
+
+@media (min-width: 1000px) {
+    body {
+        .main {
+            .visor {
+                max-width: 30%;
+            }
+        }
+    }
+}
+
