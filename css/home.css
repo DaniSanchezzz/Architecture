@@ -1,3 +1,26 @@
+.header{
+    grid-area: header;
+}
+
+.main{
+    grid-area: main;
+}
+
+.footer{
+    grid-area: footer;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+}
+
 .main{
 
     font-family: cormorant;
@@ -35,11 +58,58 @@
         }
 
         .description__text{
-            font-size: 1.2remrem;
+            font-size: 1.1rem;
             font-weight: bolder;
             display: flex;
             align-items: center;
             letter-spacing: 1px;
+        }
+    }
+
+    .ages{
+        width: 100%;
+        padding: 0px 20px;
+
+        .ages__title{
+            font-family: cinzel;
+            font-size: 1.5rem;
+        }
+
+        .cards{
+            width: 100%;
+            display: grid;
+            gap: 40px;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+            .card{
+                min-width: 0;
+
+                .card__img{
+                    width: 100%;
+                    display: block;
+                    object-fit: cover;
+                    border-radius: 0.25em;
+                }
+
+                .card__cont{
+                    padding:0px;
+
+                    .card__title{
+                        font-size: 1.2rem;
+                        font-variant: small-caps;
+                        border-bottom: 2px solid #121112;
+                    }
+
+                    .card__btn{
+                        background-color: #121112;
+                        color: white;
+                        text-decoration: none;
+                        padding: 5px 20px;
+                        border-radius: 0.25em;
+                    }
+
+                }
+            }
         }
     }
 }
