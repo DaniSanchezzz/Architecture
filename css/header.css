@@ -1,0 +1,31 @@
+.header{
+    margin: 0 auto;
+    background-color: #121112;
+
+    .header__cont{
+        width: 100%;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+
+        .header__logo{
+            display: flex;
+            align-items: center;
+            font-family: cinzel;
+
+            .logo__img{
+                width: 50px;
+            }
+
+            .logo__text{
+                color: white;
+                text-decoration: none;
+                font-size: 2rem;
+            }
+        }
+
+        .nav{
+            display: none;
+        }
+    }
+}
